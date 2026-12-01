@@ -1,0 +1,5 @@
+﻿  CryptStr.cpp
+LINK : warning LNK4075: /INCREMENTAL は /OPT:ICF の指定によって無視されます。
+  CryptStr.vcxproj -> C:\Users\ikasa\ika\CryptStr\x64\Release\CryptStr.exe
+  'pwsh.exe' は、内部コマンドまたは外部コマンド、
+  操作可能なプログラムまたはバッチ ファイルとして認識されていません。

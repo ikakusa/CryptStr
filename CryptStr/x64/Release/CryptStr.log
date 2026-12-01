@@ -1,0 +1,22 @@
+﻿  CryptStr.cpp
+C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptLib.h(28,30): warning C4267: '初期化中': 'size_t' から 'uint32_t' に変換しました。データが失われているかもしれません。
+  (ソース ファイル 'CryptStr.cpp' をコンパイルしています)
+      C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptLib.h(28,30):
+      テンプレートインスタンス化コンテキスト (最初に最も古いもの) は
+          C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptStr.cpp(6,35):
+          コンパイル対象の クラス テンプレート インスタンス化 'ikakusa::protected_string<const char (&)[6],6,0>' のリファレンスを確認してください
+          C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptLib.h(27,42):
+          クラス テンプレート メンバー関数 'uint32_t ikakusa::protected_string<const char (&)[6],6,0>::generate_seed(size_t)' のコンパイル中
+              C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptLib.h(51,27):
+              'ikakusa::protected_string<const char (&)[6],6,0>::reveal' の 'ikakusa::protected_string<const char (&)[6],6,0>::generate_seed' への最初の参照を参照してください
+              C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptStr.cpp(6,35):
+              'main' の 'ikakusa::protected_string<const char (&)[6],6,0>::reveal' への最初の参照を参照してください
+  
+  コード生成しています。
+  5 of 110 functions ( 4.5%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    4 functions had inline decision re-evaluated but remain unchanged
+  コード生成が終了しました。
+  CryptStr.vcxproj -> C:\Users\ikasa\ika\CryptStr\CryptStr\x64\Release\CryptStr.exe
+  'pwsh.exe' は、内部コマンドまたは外部コマンド、
+  操作可能なプログラムまたはバッチ ファイルとして認識されていません。

@@ -1,0 +1,18 @@
+﻿  CryptStr.cpp
+C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptLib.h(20,30): warning C4267: '初期化中': 'size_t' から 'uint32_t' に変換しました。データが失われているかもしれません。
+  (ソース ファイル 'CryptStr.cpp' をコンパイルしています)
+      C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptLib.h(20,30):
+      テンプレートインスタンス化コンテキスト (最初に最も古いもの) は
+          C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptStr.cpp(6,35):
+          コンパイル対象の クラス テンプレート インスタンス化 'ikakusa::protected_string<const char (&)[6],6,0>' のリファレンスを確認してください
+          C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptLib.h(19,47):
+          クラス テンプレート メンバー関数 'uint32_t ikakusa::protected_string<const char (&)[6],6,0>::generate_seed(size_t)' のコンパイル中
+              C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptLib.h(48,27):
+              'ikakusa::protected_string<const char (&)[6],6,0>::reveal' の 'ikakusa::protected_string<const char (&)[6],6,0>::generate_seed' への最初の参照を参照してください
+              C:\Users\ikasa\ika\CryptStr\CryptStr\CryptStr\CryptStr.cpp(6,35):
+              'main' の 'ikakusa::protected_string<const char (&)[6],6,0>::reveal' への最初の参照を参照してください
+  
+  LINK : プログラム データベース C:\Users\ikasa\ika\CryptStr\CryptStr\x64\Debug\CryptStr.pdb が指定されていません。フル リンクを行います。
+  CryptStr.vcxproj -> C:\Users\ikasa\ika\CryptStr\CryptStr\x64\Debug\CryptStr.exe
+  'pwsh.exe' は、内部コマンドまたは外部コマンド、
+  操作可能なプログラムまたはバッチ ファイルとして認識されていません。
